@@ -3,7 +3,7 @@
 ### A little about me
 <ul>
   <li>Currently third-year student at SibFU</li>
-  <li>Interested in Python Backend Development</li>
+  <li>Interested in Backend Development</li>
   <li>I love building projects and learning new technologies</li>
 </ul>
 
