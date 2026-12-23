@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hello there! I'm Vova 👋
+
+### A little about me
+<ul>
+  <li>Currently third-year student at SibFU</li>
+  <li>Interested in Python Backend Development</li>
+  <li>I love building projects and learning new technologies</li>
+</ul>
+
+That's all. Thanks for stopping by!
+
 
 <!--
 **PROtest16/PROtest16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
